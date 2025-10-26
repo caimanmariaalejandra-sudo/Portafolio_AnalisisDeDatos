@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portafolio - Analista de Datos | Maria Alejandra</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Rozha+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="top">
+    <div class="encabezado">
+      <img src="img/logo.png" alt="Logo" class="logo">
+      <div class="titulo">
+        <h1>Maria Alejandra Caimán</h1>
+        <p class="sub">Aspirante a Ingeniería de Sistemas · Analista de Datos en formación</p>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#github">Repositorio</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="container">
+    <h2>Sobre mí</h2>
+    <div class="about-grid">
+      <img src="img/placeholder.png" alt="Foto de perfil" class="perfil">
+      <div>
+        <p>
+          Hola — soy <strong>Maria Alejandra</strong>, estudiante de grado 11 con interés en análisis de datos, visualización y solución de problemas con tecnología.
+          Me gusta combinar la creatividad (ballet/folclor) con la lógica de la programación para comunicar resultados que importen.
+        </p>
+        <p>
+          Actualmente aprendiendo: <em>Python (pandas), SQL, Power BI, visualización y estadística básica</em>. 
+          Mi objetivo: realizar proyectos de datos que muestren historias claras y accionables.
+        </p>
+        <p class="cta">
+          <a href="#projects" class="btn">Ver proyectos</a>
+          <a href="#contact" class="btn ghost">Contactarme</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="container">
+    <h2>Proyectos</h2>
+
+    <p class="lead">Proyectos con explicación del problema, datos, metodología y resultados. Cada tarjeta enlaza al repositorio o notebook.</p>
+
+    <div class="projects-grid">
+      <!-- Project card (duplicar/editar para cada proyecto) -->
+      <article class="card">
+        <img src="img/placeholder.png" alt="Proyecto ejemplo" class="card-img">
+        <div class="card-body">
+          <h3>Control de Gastos Personales</h3>
+          <p class="meta">Herramientas: Google Sheets · Visualizaciones · Resumen mensual</p>
+          <p>Analicé mis gastos personales para identificar categorías con mayor gasto y propuse un presupuesto mensual. Incluye gráficos y una hoja dinámica.</p>
+          <div class="card-foot">
+            <a href="https://docs.google.com" target="_blank" class="btn small">Ver demo</a>
+            <a href="https://github.com/tuusuario/tu-repo" target="_blank" class="btn small ghost">Código</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Ejemplo: proyecto en Python/Notebook -->
+      <article class="card">
+        <img src="img/placeholder.png" alt="Proyecto Kaggle" class="card-img">
+        <div class="card-body">
+          <h3>Análisis de participación en danza folclórica</h3>
+          <p class="meta">Herramientas: Python (pandas, matplotlib), SQL</p>
+          <p>Dataset de ensayos y presentaciones, limpieza de datos, análisis de asistencia por edad y recomendaciones para mejorar retención.</p>
+          <div class="card-foot">
+            <a href="#" class="btn small">Ver notebook</a>
+            <a href="#" class="btn small ghost">Código</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Añadir más tarjetas según necesites -->
+    </div>
+  </section>
+
+  <!-- ===== SKILLS / CHECKLIST ===== -->
+  <section id="skills" class="container">
+    <h2>Lista de verificación de habilidades</h2>
+    <p class="lead">Marca tu progreso en cada habilidad (Ninguno / Básico / Intermedio / Avanzado)</p>
+
+    <div class="skills-grid">
+      <div class="skills-left">
+        <ul id="skills-list" class="skill-list">
+          <li><label><input type="checkbox" data-skill="Excel"> Microsoft Excel / Google Sheets</label></li>
+          <li><label><input type="checkbox" data-skill="SQL"> SQL (consultas básicas)</label></li>
+          <li><label><input type="checkbox" data-skill="Python"> Python (pandas, matplotlib)</label></li>
+          <li><label><input type="checkbox" data-skill="Viz"> Visualización (Power BI / Tableau)</label></li>
+          <li><label><input type="checkbox" data-skill="Stats"> Estadística básica</label></li>
+          <li><label><input type="checkbox" data-skill="Comms"> Comunicación y presentación</label></li>
+        </ul>
+        <p class="note">(Los checkboxes guardan el estado en tu navegador para esta página)</p>
+      </div>
+
+      <div class="skills-right">
+        <h3>Mi progreso</h3>
+        <div id="progress">
+          <p>Ninguna habilidad marcada todavía.</p>
+        </div>
+        <button id="resetBtn" class="btn ghost small">Reiniciar checklist</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GITHUB / REPO ===== -->
+  <section id="github" class="container">
+    <h2>Repositorio y GitHub Pages</h2>
+    <p>Recomiendo crear un repositorio por proyecto con un buen <code>README.md</code> que explique: objetivo, datos, pasos, resultados y cómo reproducir.</p>
+
+    <div class="repo-steps">
+      <ol>
+        <li>Crear repo en GitHub: <code>Portafolio_AnalisisDeDatos</code>.</li>
+        <li>Subir notebooks, CSVs (o enlaces) y capturas de pantalla.</li>
+        <li>Escribir README con secciones: Resumen, Datos, Metodología, Resultados, Ejecutar (dependencias).</li>
+        <li>Usar GitHub Pages o Binder para mostrar resultados interactivos.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <footer id="contact" class="container">
+    <h2>Contacto</h2>
+    <p>Email: <a href="mailto:caimanmariaalejandra@gmail.com">caimanmariaalejandra@gmail.com</a> · GitHub: <a href="https://github.com/caimanmariaalejandra-sudo" target="_blank">caimanmariaalejandra-sudo</a></p>
+    <p class="small">© <span id="year"></span> Maria Alejandra Caimán</p>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
